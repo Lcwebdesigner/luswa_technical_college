@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 100" role="img" aria-label="Elite Tech Academy">
+  <polygon points="50,6 88.1,28 88.1,72 50,94 11.9,72 11.9,28" fill="#10223B"/>
+  <rect x="33" y="28" width="8" height="44" rx="2" fill="#FFFFFF"/>
+  <rect x="33" y="28" width="32" height="8" rx="2" fill="#F2A93B"/>
+  <rect x="33" y="46" width="24" height="8" rx="2" fill="#FFFFFF"/>
+  <rect x="33" y="64" width="32" height="8" rx="2" fill="#FFFFFF"/>
+  <circle cx="71" cy="32" r="4.5" fill="#F2A93B"/>
+  <circle cx="63" cy="50" r="4.5" fill="#FFFFFF"/>
+  <circle cx="71" cy="68" r="4.5" fill="#FFFFFF"/>
+  <text x="106" y="56" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="35" font-weight="800" fill="#10223B" letter-spacing="-0.5">Elite Tech</text>
+  <text x="108" y="79" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="15" font-weight="600" fill="#B96F00" letter-spacing="7.2">ACADEMY</text>
+</svg>
