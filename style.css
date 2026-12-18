@@ -275,8 +275,27 @@ h2 span { color: var(--sky); }
 }
 .course-content h3 { font-size: 1.25rem; margin-bottom: 8px; }
 .course-content p { color: var(--muted); font-size: .95rem; margin-bottom: 18px; flex: 1; }
-.course-content a { color: var(--sky); font-weight: 700; }
-.course-content a:hover { color: var(--ink); }
+.course-content .course-join-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: auto;
+    padding: 13px 18px;
+    border-radius: 6px;
+    background: var(--amber);
+    color: var(--ink);
+    font-weight: 800;
+    transition: background .2s, transform .2s, box-shadow .2s;
+}
+.course-content .course-join-btn:hover {
+    background: #ffbf5c;
+    color: var(--ink);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(16,34,59,.12);
+}
+.course-content .course-join-btn i { font-size: .9rem; }
 
 /* ---------- Why us ---------- */
 .why-us { background: var(--ink); color: #cdd7e6; padding: 100px 24px; }
